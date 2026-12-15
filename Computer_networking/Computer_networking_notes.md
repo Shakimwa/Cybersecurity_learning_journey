@@ -1,6 +1,6 @@
 # Computer Networking
 
-## 1.Introduction to Computer Networking
+## Introduction to Computer Networking
 **- Computer Networking** is the practice of connecting two or more computing devices so they can communicate and share resources.
 Computer networks allow us to:
 
