@@ -24,6 +24,17 @@ Computer networks allow us to:
 
 **-Modem:** Converts signals between your ISP line and digital data your network can use.
 
+- *Fiber (Optical / ONT):* Converts light signals over fiber-optic cables into digital data.
+
+- *Cable modem:* Connects through a coaxial cable (the same line used for cable TV) and is widely used for high-speed home internet.
+
+- *DSL modem:* Uses a standard copper phone line to carry data, often on frequencies separate from voice calls.
+
+- *Satellite modem:* Connects through a dish and orbiting satellite, making it useful in remote areas without wired lines.
+
+
+
+
 **-Switch:** Connects wired devices inside a Local Area Network (LAN) and forwards frames to the right MAC address rather than every port.
 
 **-Router:** Connects separate networks—such as your LAN and the internet—and routes packets using IP addresses.
