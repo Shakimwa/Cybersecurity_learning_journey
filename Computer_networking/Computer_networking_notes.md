@@ -43,6 +43,21 @@ Computer networks allow us to:
 
 **-Wi-Fi:** Wireless networking technology that uses radio waves to connect devices—like phones, laptops, and smart TVs—to the internet or each other without cables
 
+## SIMPLE HOME NETWORK SETUP ##
+- The Internet service provider provides internet to a house via Cable television or Telephone lines
+- You connect those external wires to the modem; it could be a cable or DSL modem.
+- You connect the modem to the home router's internet port.
+- Configure the router using a web browser on one of the connected devices and it is now connected to the internet.
+- Connect the devices to the router either using wired or wireless means.
+- The router contains a DCHP server that assigns IP addresses to devices connected to the router.
+- The router contains a built-in firewall that protects connected devices from being exposed while on the internet.
+- The router also contains a built in wireless access point (WAP) and radio antennas which gives it its wireless connetion capabilities.
+
+
+
+
+
+
 
 
 
