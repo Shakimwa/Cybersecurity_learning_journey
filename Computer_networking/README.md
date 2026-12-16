@@ -6,12 +6,12 @@ This folder contains notes, exercises, practical activities and concepts I learn
 
 ## Topics include:
 
--Networking fundamentals
+- Networking fundamentals
 
--Network devices
+- Network devices
 
--IP adressing
+- IP adressing
 
--Network protocols
+- Network protocols
 
--Network security
+- Network security
