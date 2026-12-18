@@ -69,6 +69,14 @@ Network protocol charactertistics:
 - Encapsulation: It is the process of adding addressing information to the pieces of data that make up the message.
 - Message pattern: Some messages require an acknowledgement before the next message can be sent.
 
+## Network Protocols ##
+- **Ethernet Protocol:** Governs Network Interface card (NIC) to (NIC) in the same network.
+- **Internet Protocol(IP):** Governs communication from initial to final destination;it makes sure information gets to its final destination.
+- **Transmission Control Protocol(TCP):** Ensures information arrives reliably.
+- **Hypertext Transfer Protocol(HTTP):** Governs the transfer of HTML.
+
+
+
 
 
 
