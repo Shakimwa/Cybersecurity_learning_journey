@@ -16,7 +16,7 @@ As a network technician, your responsibility is to configure the router using a 
 - 2 Desktop computer
 - 2 Laptops
 - 1 Smartphone
-- 1 server
+- 1 ISP
 
 
 
