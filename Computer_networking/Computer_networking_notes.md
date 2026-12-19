@@ -71,18 +71,42 @@ Network protocol charactertistics:
 
 ## Network Protocols ##
 - **Ethernet Protocol:** Governs Network Interface card (NIC) to (NIC) in the same network.
-- **Internet Protocol(IP):** Governs communication from initial to final destination;it makes sure information gets to its final destination.
-- **Transmission Control Protocol(TCP):** Ensures information arrives reliably.
+- **Internet Protocol(IP):** Governs communication from initial to final destination; it makes sure information gets to its final destination whether it is from the same or different network
+- **Transmission Control Protocol(TCP):** Ensures information arrives reliably.f
 - **Hypertext Transfer Protocol(HTTP):** Governs the transfer of HTML.
 
+## Layered Models ##
+Layered models help us visualize how the various protocols work together to enable network communications.
+The layered model has many benefits:
+- Assists in protocol design, because protocols that operate at a specific layer have defined information that they act upon and a defined interface to the layers above and below.
+- Fosters competition because products from different vendors can work together.
+- Enables technology changes to occur at one level without affecting the other levels.
+- Provides a common language to describe networking functions and capabilities.
 
+There are two basic types of models that we use to describe the functions that must occur in order for network communications to be successful:
 
+**-Protocol model:** A model that describes the specific protocols used to enable communication between devices in a network. The TCP/IP model is a protocol model because it describes the functions that occur at each layer of protocols within the  TCP/IP suite.
 
+**-Reference model:** A theoretical framework that explains how network communication should be organized into different layers. The primary purpose of this model is to aid in clearer understanding of the functions and processes necessary for network communications.
 
+### Layers of TCP/IP Model ###
+| TCP/IP MODEL LAYER | DESCRIPTION                                                                       |
+|--------------------|-----------------------------------------------------------------------------------|
+| Application        | Represents data to the user, plus encoding and dialog control                     |
+| Transport          | Supports communication between various devices across diverse networks. |
+| Internet           | Determines the best path through the network.                                     |
+| Network Access     | Controls the devices and media that make up the network                           |
 
-
-
-
+### Layers of OSI Model ###
+| OSI Model Layer | DESCRIPTION                                                                                                                                                                                                        |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Application     | Contains protocols used for process to process communications.                                                                                                                                                     |
+| Presentation    | Provides for common representation of the data transferred between application layer services.                                                                                                                     |
+| Session         | Provides services to the presentation layer to organize its dialogue and to manage its data exchange.                                                                                                              |
+| Transport       | Defines services to segment, transfer and reassemble the data for individual communications between the end devices .                                                                                              |
+| Network         | Provides services to exchange the individual pieces of data over the network between identified end devices                                                                                                        |
+| Data Link       | The data link layer protocols describe methods for exchanging data frames between devices over a common media.                                                                                                     |
+| Physical        | The physical layer protocols describe the mechanical , electrical, functional and procedural means to activate. maintain and de-activate physical connections for a bit transmission to and from a network device. |
 
 
 
