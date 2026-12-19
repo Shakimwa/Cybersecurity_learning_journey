@@ -107,6 +107,28 @@ There are two basic types of models that we use to describe the functions that m
 | Network         | Provides services to exchange the individual pieces of data over the network between identified end devices                                                                                                        |
 | Data Link       | The data link layer protocols describe methods for exchanging data frames between devices over a common media.                                                                                                     |
 | Physical        | The physical layer protocols describe the mechanical , electrical, functional and procedural means to activate. maintain and de-activate physical connections for a bit transmission to and from a network device. |
+ 
+### Comparison of OSI AND TCP/IP Model ###
+| OSI Model Layer | TCP/IP Model|   |
+|-----------------|-------------|---|
+|7. Application   |Application  |   |
+|6. Presentation  |             |   |
+|5. Session       |             |   |
+|                 |             |   |
+|4. Transport     | Transport   |   |
+|3. Network       | Internet    |   |
+|                 |             |   |
+|2. Data Link     | Network     |   |
+|1. Physical      | Access      |   |
+
+The key similarities are in the transport and network layers; however, the two models differ in how they relate to the layers above and below each layer:
+
+- OSI Layer 3, the network layer, maps directly to the TCP/IP internet layer. This layer is used to describe protocols that address and route messages through an internetwork.
+- OSI Layer 4, the transport layer, maps directly to the TCP/IP transport layer. This layer describes general services and functions that provide ordered and reliable delivery of data between source and destination hosts.
+- The TCP/IP application layer includes several protocols that provide specific functionality to a variety of end user applications. The OSI model Layers 5, 6, and 7 are used as references for application software developers and vendors to produce applications that operate on networks.
+
+Both the TCP/IP and OSI models are commonly used when referring to protocols at various layers. Because the OSI model separates the data link layer from the physical layer, it is commonly used when referring to these lower layers.
+
 
 
 
