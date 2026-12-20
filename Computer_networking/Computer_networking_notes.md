@@ -111,15 +111,15 @@ There are two basic types of models that we use to describe the functions that m
 ### Comparison of OSI AND TCP/IP Model ###
 | OSI Model Layer | TCP/IP Model| Protocol Data unit  |  Devices                                       |  Internet Protocol Suite
 |-----------------|-------------|---------------------|------------------------------------------------|---------------------------------------------------------------------------------------|
-|7. Application   |Application  |   Data              | Layer 7 Firewall                               | HTTP, DNS, DHCP, FTP, Telnet, SSH, SMTP, POP, IMAP, NTP, SNMP, TLS/SSL, BGP, RIP, SIP |
+|7. Application   | Application |   Data              | Layer 7 Firewall                               | HTTP, DNS, DHCP, FTP, Telnet, SSH, SMTP, POP, IMAP, NTP, SNMP, TLS/SSL, BGP, RIP, SIP |
 |6. Presentation  |             |                     |                                                |                                                                                       |
 |5. Session       |             |                     |                                                |                                                                                       |
 |                 |             |                     |                                                |                                                                                       |
 |4. Transport     | Transport   |  Segments           | Layer 4 Firewall                               | TCP, UDP                                                                              |
 |3. Network       | Internet    |  Packets            | Router, Multilayer switch, Wireless Router     | IPV4, IPV6, ICMP, ICMPV6, IPSec, OSPF, EIGRP                                          |
 |                 |             |                     |                                                |                                                                                       |
-|2. Data Link     | Network     |  Frames             | Switch, Bridge, NIC, Wireless Access Point     | MAC, ARP, Ethernet 802.3, CDP, LLDP, HDLC, PPPC, DSL, L2TP, 802.11, SONET/SDH         |
-|1. Physical      | Access      |  Bits               | Hub, NIC, Wireless Access Point, Wires         |                                                                                       |
+|2. Data Link     |NetworkAccess|  Frames             | Switch, Bridge, NIC, Wireless Access Point     | MAC, ARP, Ethernet 802.3, CDP, LLDP, HDLC, PPPC, DSL, L2TP, 802.11, SONET/SDH         |
+|1. Physical      |             |  Bits               | Hub, NIC, Wireless Access Point, Wires         |                                                                                       |
 
 The key similarities are in the transport and network layers; however, the two models differ in how they relate to the layers above and below each layer:
 
