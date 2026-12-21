@@ -49,7 +49,7 @@ Computer networks allow us to:
 - You connect the modem to the home router's internet port.
 - Configure the router using a web browser on one of the connected devices and it is now connected to the internet.
 - Connect the devices to the router either using wired or wireless means.
-- The router contains a DCHP server that assigns IP addresses to devices connected to the router.
+- The router contains a DHCP server that assigns IP addresses to devices connected to the router.
 - The router contains a built-in firewall that protects connected devices from being exposed while on the internet.
 - The router also contains a built in wireless access point (WAP) and radio antennas which gives it its wireless connetion capabilities.
 
@@ -72,7 +72,7 @@ Network protocol charactertistics:
 ## Network Protocols ##
 - **Ethernet Protocol:** Governs Network Interface card (NIC) to (NIC) in the same network.
 - **Internet Protocol(IP):** Governs communication from initial to final destination; it makes sure information gets to its final destination whether it is from the same or different network
-- **Transmission Control Protocol(TCP):** Ensures information arrives reliably.f
+- **Transmission Control Protocol(TCP):** Ensures information arrives reliably.
 - **Hypertext Transfer Protocol(HTTP):** Governs the transfer of HTML.
 
 ## Layered Models ##
