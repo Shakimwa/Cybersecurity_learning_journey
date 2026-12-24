@@ -15,7 +15,7 @@ As a network technician, your responsibility is to configure the router using a 
 - 1 Wireless router
 - 2 Desktop computer
 - 1 Laptop
-- 1 Smartphone
+
 
 
 
