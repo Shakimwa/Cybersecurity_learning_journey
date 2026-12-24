@@ -54,21 +54,21 @@ The **ISP** section consists of a **DSL** modem connected to a simulated Safaric
 
 ### 1. Network Setup
 
-- Designed the network topology using Cisco Packet Tracer.
-- Connected the wireless router to the **DSL** modem.
-- Established the connection between the modem and **ISP** cloud.
-- Connected the **ISP**-side switch to the **DNS** and Web Servers.
-- Connected the home devices to the wireless router.
+- I designed the network topology using Cisco Packet Tracer.
+- I connected the wireless router to the **DSL** modem.
+- I established the connection between the modem and **ISP** cloud.
+- I connected the **ISP**-side switch to the **DNS** and Web Servers.
+- I connected the home devices to the wireless router.
 
 ### 2. Wireless Router Configuration
 
-Configured the wireless router to provide connectivity to home devices.
+I configured the wireless router to provide connectivity to home devices.
 
 The configuration included:
 
 - Setting a customized Wi-Fi network name (**SSID**).
 - Configuring wireless security.
-- Setting up the router's **LAN** IP address.
+- Setting up the router's **LAN** IP address as well us Internet WAN IP address.
 - Configuring the **DHCP** service.
 
 ### 3. DHCP Configuration
