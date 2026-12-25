@@ -129,7 +129,9 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 5. DNS Server Configuration
 
-![**DNS** Configuration](Screenshots/DNS_Configuration.png)
+![**DNS** Configuration](Screenshots/DNS_Server_Service.png)
+
+![**DNS** Configuration](Screenshots/DNS_Server_IP_Configuration.png)
 
 ### 6. Web Server Configuration
 
