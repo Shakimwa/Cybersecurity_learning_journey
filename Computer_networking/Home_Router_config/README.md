@@ -117,7 +117,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 2. Wireless Router Configuration
 
-![Router Configuration](Screenshots/Router_Configuration.png)
+![Router Configuration](Screenshots/Wireless_Router_Configuration.png)
 
 ### 3. Wireless Security Settings
 
