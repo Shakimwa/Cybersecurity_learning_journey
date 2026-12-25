@@ -125,7 +125,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 4. DHCP Configuration
 
-![**DHCP** Configuration](Screenshots/DHCP_Configuration.png)
+![**ISP** Configuration](Screenshots/ISP_Configuration.png)
 
 ### 5. DNS Server Configuration
 
@@ -141,7 +141,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 7. Browser Testing
 
-![Browser Test](Screenshots/Web_Connectivity.png)
+![Browser Test](Screenshots/Web_Connectivity_Test.png)
 
 ## 📚 Skills and Concepts Practised
 
