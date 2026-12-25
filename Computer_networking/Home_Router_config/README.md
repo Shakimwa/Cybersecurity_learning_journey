@@ -115,7 +115,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ![Network Topology](Screenshots/Network_Topology.png)
 
-### 2. Wireless Router Configuration
+### 2. Wireless Router Configuration (Internet and Network Setup)
 
 ![Router Configuration](Screenshots/Wireless_Router_Configuration.png)
 
@@ -123,7 +123,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ![Wireless Settings](Screenshots/Wireless_Security.png)
 
-### 4. DHCP Configuration
+### 4. ISP Configuration
 
 ![**ISP** Configuration](Screenshots/ISP_Configuration.png)
 
