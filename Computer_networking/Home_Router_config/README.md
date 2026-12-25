@@ -167,11 +167,10 @@ It also provided hands-on experience with **DHCP**, **DNS**, wireless networking
 
 ---
 
-**Project Status:** Completed ✅
 
 **Software:** Cisco Packet Tracer
 
 **Category:** Computer Networking
 
-**Author:** Shakimwa
+**Author:** Shakimwa (Solomon Mwakisha)
 
