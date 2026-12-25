@@ -73,7 +73,7 @@ The configuration included:
 
 ### 3. DHCP Configuration
 
-Enabled **DHCP** to automatically assign IP addresses to connected home devices.
+I enabled **DHCP** to automatically assign IP addresses to connected home devices.
 
 This allows devices to obtain their network configuration without manually assigning IP addresses.
 
@@ -84,8 +84,7 @@ Configured a **DNS** server to provide domain name resolution.
 A **DNS** record was created for:
 
 - **Domain Name:** google.com
-- **Destination:** IP address of the simulated Web Server.
-
+- **Destination:** 192.168.10.12
 This allows users to access the hosted website using a domain name instead of manually entering its IP address.
 
 ### 5. Web Server Configuration
