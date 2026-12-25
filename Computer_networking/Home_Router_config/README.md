@@ -121,7 +121,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 3. Wireless Security Settings
 
-![Wireless Settings](Screenshots/Wireless_Settings.png)
+![Wireless Settings](Screenshots/Wireless_Security.png)
 
 ### 4. DHCP Configuration
 
@@ -135,11 +135,13 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ### 6. Web Server Configuration
 
-![Web Server Configuration](Screenshots/Web_Server_Configuration.png)
+![Web Server Configuration](Screenshots/Google_HTTP_Service.png)
+
+![Web Server Configuration](Screenshots/Google_Server_IP_Configuration.png)
 
 ### 7. Browser Testing
 
-![Browser Test](Screenshots/Browser_Test.png)
+![Browser Test](Screenshots/Web_Connectivity.png)
 
 ## 📚 Skills and Concepts Practised
 
