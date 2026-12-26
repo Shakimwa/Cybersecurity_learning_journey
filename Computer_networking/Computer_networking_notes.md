@@ -65,7 +65,7 @@ Network protocol charactertistics:
 - Message Format: When a message is sent, it must use a specific format or structure.
 - Message size: When a long message is sent from one host to another, it is necessary to break the message into smaller pieces so that the message can be delivered reliably.
 - Timing: Timing determines the speed at which the bits can be transmitted across the network.
-- Encoding: Messages sent across the network are first converted into bits by the sending host. Each bit is encoded into a pattern of sounds, light waves or electrical impulses depending on the network media over which the bits are transmitted. The destination host receives and decides the signals in order to interpret the message.
+- Encoding: Messages sent across the network are first converted into bits by the sending host. Each bit is encoded into a pattern of sounds, light waves or electrical impulses depending on the network media over which the bits are transmitted. The destination host receives and decodes the signals in order to interpret the message.
 - Encapsulation: It is the process of adding addressing information to the pieces of data that make up the message.
 - Message pattern: Some messages require an acknowledgement before the next message can be sent.
 
