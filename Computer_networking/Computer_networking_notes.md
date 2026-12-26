@@ -66,7 +66,7 @@ Network protocol charactertistics:
 - Message size: When a long message is sent from one host to another, it is necessary to break the message into smaller pieces so that the message can be delivered reliably.
 - Timing: Timing determines the speed at which the bits can be transmitted across the network.
 - Encoding: Messages sent across the network are first converted into bits by the sending host. Each bit is encoded into a pattern of sounds, light waves or electrical impulses depending on the network media over which the bits are transmitted. The destination host receives and decodes the signals in order to interpret the message.
-- Encapsulation: It is the process of adding addressing information to the pieces of data that make up the message.
+- Encapsulation: It is the process of adding addressing information to the pieces of data that make up the message.Process of placing one message format inside another message format.
 - Message pattern: Some messages require an acknowledgement before the next message can be sent.
 
 **A standard** is is a set of rules that determines how something must be done. Networking and internet standards ensure that all devices connecting to the network implement the same set of rules or protocols in the same manner. Using standards, it is possible for different devices to send information to each other over the internet.
