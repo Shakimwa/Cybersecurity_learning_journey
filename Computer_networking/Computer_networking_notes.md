@@ -69,6 +69,8 @@ Network protocol charactertistics:
 - Encapsulation: It is the process of adding addressing information to the pieces of data that make up the message.
 - Message pattern: Some messages require an acknowledgement before the next message can be sent.
 
+**A standard** is is a set of rules that determines how something must be done. Networking and internet standards ensure that all devices connecting to the network implement the same set of rules or protocols in the same manner. Using standards, it is possible for different devices to send information to each other over the internet.
+
 ## Network Protocols ##
 - **Ethernet Protocol:** Governs Network Interface card (NIC) to (NIC) in the same network.
 - **Internet Protocol(IP):** Governs communication from initial to final destination; it makes sure information gets to its final destination whether it is from the same or different network
