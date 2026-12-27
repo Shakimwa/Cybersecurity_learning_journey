@@ -167,10 +167,12 @@ It also provided hands-on experience with **DHCP**, **DNS**, wireless networking
 
 ---
 
-
-**Software:** Cisco Packet Tracer
+**Author:** Shakimwa (Solomon Mwakisha)
 
 **Category:** Computer Networking
 
-**Author:** Shakimwa (Solomon Mwakisha)
+**Software:** Cisco Packet Tracer
+
+**Completion Date:** 25th December 2026
+
 
