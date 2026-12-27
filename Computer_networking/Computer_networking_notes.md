@@ -4,15 +4,15 @@
 **- Computer Networking** is the practice of connecting two or more computing devices so they can communicate and share resources.
 Computer networks allow us to:
 
--Share file and information
+- Share file and information
 
--Communicate with other people
+- Communicate with other people
 
--Share resources such as printers
+- Share resources such as printers
 
--Access the internet
+- Access the internet
 
--Exchange data between devices
+- Exchange data between devices
 
 ## Types of Computer networks
 1. **LAN(Local Area Network):** Connects devices within a small geographical area such as a home, school or office.
