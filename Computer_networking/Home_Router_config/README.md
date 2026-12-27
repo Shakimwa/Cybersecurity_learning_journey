@@ -42,7 +42,7 @@ The network consists of two main sections:
 
 **1. Home Network**
 
-The home network consists of a wireless router connecting two desktop computers and a laptop. The router provides wireless connectivity and manages the local network.
+The home network consists of a wireless router connecting two desktop computers and a laptop. The router provides both wired and wireless connectivity and manages the local network.
 
 **2. **ISP** and Server Network**
 
@@ -55,10 +55,11 @@ The **ISP** section consists of a **DSL** modem connected to a simulated Safaric
 ### 1. Network Setup
 
 - I designed the network topology using Cisco Packet Tracer.
+- I connected the home devices to the wireless router.
 - I connected the wireless router to the **DSL** modem.
 - I established the connection between the modem and **ISP** cloud.
 - I connected the **ISP**-side switch to the **DNS** and Web Servers.
-- I connected the home devices to the wireless router.
+
 
 ### 2. Wireless Router Configuration
 
@@ -68,7 +69,7 @@ The configuration included:
 
 - Setting a customized Wi-Fi network name (**SSID**).
 - Configuring wireless security.
-- Setting up the router's **LAN** IP address as well us Internet WAN IP address.
+- Setting up the router's **LAN** IP address as well us its Internet WAN IP address.
 - Configuring the **DHCP** service.
 
 ### 3. DHCP Configuration
@@ -77,7 +78,12 @@ I enabled **DHCP** to automatically assign IP addresses to connected home device
 
 This allows devices to obtain their network configuration without manually assigning IP addresses.
 
-### 4. DNS Server Configuration
+### 4. ISP Configuration
+
+I configured the ISP as well inorder to ensure proper connectivity between the Home network (Router) and the Server-side network (Web and DNS servers)
+
+
+### 5. DNS Server Configuration
 
 Configured a **DNS** server to provide domain name resolution.
 
@@ -88,7 +94,7 @@ A **DNS** record was created for:
   
 This allows users to access the hosted website using a domain name instead of manually entering its IP address.
 
-### 5. Web Server Configuration
+### 6. Web Server Configuration
 
 Configured a Web Server to host a website within the simulated network environment.
 
@@ -102,8 +108,7 @@ The following tests were performed to verify the network functionality:
 |---|---|
 | Accessing the Web Server using its IP address | Successful |
 | Accessing the Web Server using google.com | Successful |
-| DNS name resolution | Successful |
-| HTTP webpage access | Successful |
+
 
 Both direct IP access and domain name access were successfully demonstrated using a web browser.
 
