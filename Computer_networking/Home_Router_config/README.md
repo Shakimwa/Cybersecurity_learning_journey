@@ -34,7 +34,7 @@ The main objectives of this project were to:
 - 2 Desktop Computers
 - 1 Laptop
 - 1 **DNS** Server
-- 1 Web Server
+- 1 Web Server (Google)
 
 ## 🌐 Network Topology
 
