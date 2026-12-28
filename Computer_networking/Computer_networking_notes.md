@@ -132,9 +132,22 @@ The key similarities are in the transport and network layers; however, the two m
 Both the TCP/IP and OSI models are commonly used when referring to protocols at various layers. Because the OSI model separates the data link layer from the physical layer, it is commonly used when referring to these lower layers.
 
 ## Internet Protocol ##
-The IPv4 address is a logical network address that identifies a particular host.
+- The IPv4 address is a logical network address that identifies a particular host.
+- An example of an IPV4 Address: 192.168.10.10
+- The subnet mask is used to identify the network on which the host is connected.
 
-An example of an IPV4 Address: 192.168.10.10
+  ### IPv4 Unicast, Broadcast, and Multicast ###
+ - **Unicast transmission** refers to one device sending a message to one other device in one-to-one communications.
+ A unicast packet has a destination IP address that is a unicast address which goes to a single recipient.
+
+IPv4 unicast host addresses are in the address range of 1.1.1.1 to 223.255.255.255. However, within this range are many addresses that are reserved for special purposes. 
+ - **Broadcast transmission** refers to a device sending a message to all the devices on a network in one-to-all communications.
+
+A broadcast packet has a destination IP address with all ones (1s) in the host portion, or 32 one (1) bits.
+**Note:** IPv4 uses broadcast packets. However, there are no broadcast packets with IPv6.
+- **Multicast transmission** reduces traffic by allowing a host to send a single packet to a selected set of hosts that subscribe to a multicast group.
+
+A multicast packet is a packet with a destination IP address that is a multicast address. IPv4 has reserved the 224.0.0.0 to 239.255.255.255 addresses as a multicast range.
 
 
 
