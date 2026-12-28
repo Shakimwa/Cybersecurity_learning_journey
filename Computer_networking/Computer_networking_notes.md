@@ -150,6 +150,16 @@ A broadcast packet has a destination IP address with all ones (1s) in the host p
 A multicast packet is a packet with a destination IP address that is a multicast address. IPv4 has reserved the 224.0.0.0 to 239.255.255.255 addresses as a multicast range.
 
 
+### Types of IPV4 Addresses ###
+#### Public and Private IP addresses ####
+**Public IPV4 addresses** are addresses which are globally routed between internet service provider routers. However, not all available IPV4 addresses can be used on the internet. There are blocks of addresses called **Private addresses** that are used by most organizations to assign IPV4 addresses to internal hosts. Private IPV4 addresses are not unique and can be used internally within any network.
+
+**NOTE:** The long term solution to IPV4 address depletion was IPV6.
+
+
+
+
+
 
 
 
