@@ -131,7 +131,10 @@ The key similarities are in the transport and network layers; however, the two m
 
 Both the TCP/IP and OSI models are commonly used when referring to protocols at various layers. Because the OSI model separates the data link layer from the physical layer, it is commonly used when referring to these lower layers.
 
+## Internet Protocol ##
+The IPv4 address is a logical network address that identifies a particular host.
 
+An example of an IPV4 Address: 192.168.10.10
 
 
 
