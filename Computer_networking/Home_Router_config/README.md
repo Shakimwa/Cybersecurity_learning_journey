@@ -1,6 +1,6 @@
-# 🏠 Home Network Setup and Configuration
+#  Home Network Setup and Configuration
 
-## 📌 Project Overview
+##  Project Overview
 
 This project involves designing and configuring a simulated home network using Cisco Packet Tracer.
 
@@ -8,7 +8,7 @@ The network provides connectivity to multiple home devices through a wireless ro
 
 The project focuses on wireless router configuration, automatic IP addressing, network security, **DNS** resolution and accessing web services through a browser.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 The main objectives of this project were to:
 
@@ -21,7 +21,7 @@ The main objectives of this project were to:
 - Verify website accessibility using a web browser.
 - Provide basic protection against unauthorized network access.
 
-## 🛠️ Tools and Equipment
+##  Tools and Equipment
 
 **Software:**
 - Cisco Packet Tracer
@@ -36,7 +36,7 @@ The main objectives of this project were to:
 - 1 **DNS** Server
 - 1 Web Server (Google)
 
-## 🌐 Network Topology
+##  Network Topology
 
 The network consists of two main sections:
 
@@ -50,7 +50,7 @@ The **ISP** section consists of a **DSL** modem connected to a simulated Safaric
 
 ![Network Topology](Screenshots/Network_Topology.png)
 
-## ⚙️ Configuration and Implementation
+##  Configuration and Implementation
 
 ### 1. Network Setup
 
@@ -100,7 +100,7 @@ Configured a Web Server to host a website within the simulated network environme
 
 The **HTTP** service was enabled to allow home devices to access the hosted webpage through a web browser.
 
-## 🧪 Testing and Verification
+##  Testing and Verification
 
 The following tests were performed to verify the network functionality:
 
@@ -114,7 +114,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 **Note:** The domain `google.com` was configured within the Packet Tracer simulation to resolve to the project's own Web Server. This does not represent access to Google's actual website.
 
-## 📸 Project Screenshots
+##  Project Screenshots
 
 ### 1. Network Topology
 
@@ -148,7 +148,7 @@ Both direct IP access and domain name access were successfully demonstrated usin
 
 ![Browser Test](Screenshots/Web_Connectivity_Test.png)
 
-## 📚 Skills and Concepts Practised
+##  Skills and Concepts Practised
 
 Through this project, I gained practical experience in:
 
@@ -162,7 +162,7 @@ Through this project, I gained practical experience in:
 - Network connectivity testing.
 - Cisco Packet Tracer.
 
-## 💡 Key Takeaways
+##  Key Takeaways
 
 This project provided practical experience in designing and configuring a simulated home network.
 
