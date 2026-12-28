@@ -155,6 +155,14 @@ A multicast packet is a packet with a destination IP address that is a multicast
 **Public IPV4 addresses** are addresses which are globally routed between internet service provider routers. However, not all available IPV4 addresses can be used on the internet. There are blocks of addresses called **Private addresses** that are used by most organizations to assign IPV4 addresses to internal hosts. Private IPV4 addresses are not unique and can be used internally within any network.
 
 **NOTE:** The long term solution to IPV4 address depletion was IPV6.
+## Legacy Classful Addressing ##
+- Class A (0.0.0.0/8 to 127.0.0.0/8) - Designed to support extremely large networks with more than 16 million host addresses. Class A used a fixed /8 prefix with the first octet to indicate the network address and the remaining three octets for host addresses (more than 16 million host addresses per network).
+- Class B (128.0.0.0 /16 - 191.255.0.0 /16) - Designed to support the needs of moderate to large size networks with up to approximately 65,000 host addresses. Class B used a fixed /16 prefix with the two high-order octets to indicate the network address and the remaining two octets for host addresses (more than 65,000 host addresses per network).
+- Class C (192.0.0.0 /24 - 223.255.255.0 /24) - Designed to support small networks with a maximum of 254 hosts. Class C used a fixed /24 prefix with the first three octets to indicate the network and the remaining octet for the host addresses (only 254 host addresses per network).
+- Class D multicast block consisting of 224.0.0.0 to 239.0.0.0
+- Class E experimental address block consisting of 240.0.0.0 - 255.0.0.0.
+
+Classful addressing has a significant drawback which is that it wastes IP Addresses therefore Classless addressing was implemented.
 
 
 
