@@ -164,6 +164,10 @@ A multicast packet is a packet with a destination IP address that is a multicast
 
 Classful addressing has a significant drawback which is that it wastes IP Addresses therefore Classless addressing was implemented.
 
+## IPV6 Addresses ##
+Due to depletion of IPV4 addresses, IPV6 addresses were implemented.
+
+
 
 
 
