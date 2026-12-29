@@ -167,8 +167,11 @@ Classful addressing has a significant drawback which is that it wastes IP Addres
 ## IPV6 Addresses ##
 Due to depletion of IPV4 addresses, IPV6 addresses were implemented.
 
+IPv6 addresses are 128 bits in length and written as a string of hexadecimal values. Every four bits is represented by a single hexadecimal digit; for a total of 32 hexadecimal values
 
+IPv6 addresses are not case-sensitive and can be written in either lowercase or uppercase.
 
+In IPv6, a hextet is the unofficial term used to refer to a segment of 16 bits, or four hexadecimal values. Each “x” is a single hextet which is 16 bits or four hexadecimal digits.
 
 
 
