@@ -76,6 +76,7 @@ Network protocol charactertistics:
 - **Internet Protocol(IP):** Governs communication from initial to final destination; it makes sure information gets to its final destination whether it is from the same or different network
 - **Transmission Control Protocol(TCP):** Ensures information arrives reliably.
 - **Hypertext Transfer Protocol(HTTP):** Governs the transfer of HTML.
+- **User Datagram Protocol(UDP):** It is a 'best effort' delivery system that does not require acknowledgment of receipt. 
 
 ## Layered Models ##
 Layered models help us visualize how the various protocols work together to enable network communications.
