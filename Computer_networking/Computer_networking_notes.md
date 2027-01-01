@@ -128,6 +128,8 @@ There are two basic types of models that we use to describe the functions that m
 |2. Data Link     |NetworkAccess|  Frames             | Switch, Bridge, NIC, Wireless Access Point     | MAC, ARP, Ethernet 802.3, CDP, LLDP, HDLC, PPPC, DSL, L2TP, 802.11, SONET/SDH         |
 |1. Physical      |             |  Bits               | Hub, NIC, Wireless Access Point, Wires         |                                                                                       |
 
+- **Encapsulation** is from the *Application layer* going downwards to the *Physical layer* and **De-encapsulation** occurs from the *Physical layer* going upwards to the *Application layer*.
+
 The key similarities are in the transport and network layers; however, the two models differ in how they relate to the layers above and below each layer:
 
 - OSI Layer 3, the network layer, maps directly to the TCP/IP internet layer. This layer is used to describe protocols that address and route messages through an internetwork.
