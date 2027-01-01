@@ -76,7 +76,15 @@ Network protocol charactertistics:
 - **Internet Protocol(IP):** Governs communication from initial to final destination; it makes sure information gets to its final destination whether it is from the same or different network
 - **Transmission Control Protocol(TCP):** Ensures information arrives reliably.
 - **Hypertext Transfer Protocol(HTTP):** Governs the transfer of HTML.
-- **User Datagram Protocol(UDP):** It is a 'best effort' delivery system that does not require acknowledgment of receipt. 
+- **User Datagram Protocol(UDP):** It is a 'best effort' delivery system that does not require acknowledgment of receipt.
+- **Domain Name System(DNS):** Resolves internet names to IP addresses.
+- **Secure Shell(SSH):** Used to provide remote access to servers and networking devices.
+- **Simple Mail Transfer Protocol(SMTP):** Sends email messages and attachments from clients to servers and from servers to other email servers.
+- **Post Office Protocol(POP):** Used by email clients to receive email and attachment from a remote server.
+- **Internet Message Access Protocol(IMAP):** Used by email clients to receive email and attachments from a remote server.
+- **Dynamic Host Configuration Protocol(DHCP):** Used to automatically configure devices with IP addressing and other necessary information to enable them to communicate over the internet.
+- **File Transfer Protocol(FTP):** Used for interactive file transfer between systems.
+
 
 ## Layered Models ##
 Layered models help us visualize how the various protocols work together to enable network communications.
