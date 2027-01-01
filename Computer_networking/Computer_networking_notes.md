@@ -99,6 +99,11 @@ There are two basic types of models that we use to describe the functions that m
 | Internet           | Determines the best path through the network.                                     |
 | Network Access     | Controls the devices and media that make up the network                           |
 
+
+![TCP/IP Model](Screenshots/TCP_IP_Model.png)
+
+
+
 ### Layers of OSI Model ###
 | OSI Model Layer | DESCRIPTION                                                                                                                                                                                                        |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
